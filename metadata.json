@@ -1,0 +1,8 @@
+{
+  "name": "FoundIt. - Smart Retrieval",
+  "description": "A professional platform for reporting and tracking lost and found items with real-time analytics and AI support.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
